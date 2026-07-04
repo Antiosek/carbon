@@ -1,0 +1,103 @@
+@import 'tailwindcss';
+
+:root {
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: #0f172a;
+  background-color: #f8fafc;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f8fafc 0%, #eef2ff 100%);
+  color: #0f172a;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+body.light-theme {
+  background: linear-gradient(135deg, #f8fafc 0%, #eef2ff 100%);
+  color: #0f172a;
+}
+
+body.light-theme h1,
+body.light-theme h2,
+body.light-theme h3,
+body.light-theme p,
+body.light-theme label,
+body.light-theme span,
+body.light-theme strong,
+body.light-theme li {
+  color: #0f172a;
+}
+
+/* body.light-theme button {
+  color: #0f172a;
+} */
+
+body.dark-theme {
+  background: linear-gradient(135deg, #020617 0%, #111827 100%);
+  color: #f8fafc;
+}
+
+.app-shell {
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+body.light-theme .app-shell {
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+body.dark-theme .app-shell {
+  background-color: #020617;
+  color: #f8fafc;
+}
+
+.panel-card {
+  background-color: #ffffff;
+  border-color: #e2e8f0;
+  color: #0f172a;
+}
+
+body.light-theme .panel-card {
+  background-color: #ffffff;
+  border-color: #e2e8f0;
+  color: #0f172a;
+}
+
+body.dark-theme .panel-card {
+  background-color: #111827;
+  border-color: #334155;
+  color: #f8fafc;
+}
+
+.panel-card-muted {
+  background-color: #f8fafc;
+  border-color: #e2e8f0;
+  color: #0f172a;
+}
+
+body.light-theme .panel-card-muted {
+  background-color: #f8fafc;
+  border-color: #e2e8f0;
+  color: #0f172a;
+}
+
+body.dark-theme .panel-card-muted {
+  background-color: #1e293b;
+  border-color: #475569;
+  color: #f8fafc;
+}
+
+#root {
+  min-height: 100vh;
+}
